@@ -21,9 +21,9 @@ int main()
 	}
 	else
 	{
-		printf("parent process  pid = %d ppid = %d\n",getpid(), getppid());
+		printf("parent process before sleep pid = %d ppid = %d\n",getpid(), getppid());
 		sleep(60);
-		printf("parent process pid = %d  ppid = %d\n",getpid(), getppid());
+		printf("parent process after sleep pid = %d  ppid = %d\n",getpid(), getppid());
 	}
 
 	return 0;

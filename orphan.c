@@ -17,13 +17,16 @@ int main()
 	if(p>1)
 	{
 		printf("Parent process pid = %d ppid = %d\n",getpid(), getppid());
+		sleep(10);
 		exit(0);
 	}
 	else
 	{
-		printf("child process  pid = %d ppid = %d\n",getpid(), getppid());
-		sleep(60);
-		printf("child process pid = %d  ppid = %d\n",getpid(), getppid());
+		printf("child process before sleep pid = %d ppid = %d\n",getpid(), getppid());
+		sleep(30);
+		printf("child process after sleep pid = %d  ppid = %d\n", getpid(), getppid());
+		// sleep(30);
+		// printf("child process after sleep pid = %d  ppid = %d\n", getpid(), getppid());
 	}
 
 	return 0;

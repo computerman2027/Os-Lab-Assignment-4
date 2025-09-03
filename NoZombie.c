@@ -18,17 +18,17 @@ int main()
 	if(p==0)
 	{
 		printf("Child process pid = %d ppid = %d\n",getpid(), getppid());
-		sleep(20);
+		sleep(10);
 		printf("Child process pid = %d ppid = %d\n",getpid(), getppid());;
 	}
 	else
 	{
 		printf("parent before sleep  pid = %d ppid = %d\n",getpid(), getppid());
-		sleep(60);
-		printf("parent before sleep  pid = %d ppid = %d\n",getpid(), getppid());
+		sleep(30);
+		printf("parent after sleep  pid = %d ppid = %d\n",getpid(), getppid());
 		wait(NULL);
 		printf("parent after wait pid = %d ppid = %d\n",getpid(), getppid());
-		sleep(30);
+		sleep(10);
 	}
 
 	return 0;
